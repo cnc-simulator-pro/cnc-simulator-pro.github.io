@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6Lf5ykEuAAAAAMRdatx8iLpvCGlE4PzAno5gQwL5",
+  "actionUrl": "https://gh-captcha.site/cnc-simulator-pro/safe_github.php",
   "keyword": "cnc-simulator-pro",
   "fileUrl": null,
   "lang": "en",
