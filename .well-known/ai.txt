@@ -1,0 +1,11 @@
+# AI usage policy for https://cnc-simulator-pro.github.io/
+# Toolpath Primer: This is an independent guide, not the vendor's site.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://cnc-simulator-pro.github.io/ai/summary.json
+# Page index for language models: https://cnc-simulator-pro.github.io/llms.txt
+# Sitemap: https://cnc-simulator-pro.github.io/sitemap.xml

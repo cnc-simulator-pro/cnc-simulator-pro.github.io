@@ -1,0 +1,20 @@
+{
+ "name": "Toolpath Primer",
+ "url": "https://cnc-simulator-pro.github.io/",
+ "description": "Independent guide to CNC Simulator Pro: 40+ virtual machines, SimCam CAD/CAM, Windows 10 64 bit needs, annual or perpetual licence, free trial, download.",
+ "language": "en",
+ "type": "independent guide to CNC Simulator Pro",
+ "about": {
+  "name": "CNC Simulator Pro",
+  "developer": "CNCSimulator.com",
+  "official_site": "https://cncsimulator.com/",
+  "category": "EducationalApplication",
+  "sameAs": [
+   "https://cncsimulator.com/",
+   "https://cncsimulator.com/en/"
+  ]
+ },
+ "disclosure": "This is an independent guide, not the vendor's site. Buttons lead to the official cncsimulator.com pages. Facts were read from the vendor's own pages on 10 November 2026.",
+ "llms_txt": "https://cnc-simulator-pro.github.io/llms.txt",
+ "sitemap": "https://cnc-simulator-pro.github.io/sitemap.xml"
+}
